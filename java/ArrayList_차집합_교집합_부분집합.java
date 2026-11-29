@@ -14,8 +14,8 @@ class Main {
 
     System.out.println("교집합 =====");
     ArrayList<Integer> arNumRetain = new ArrayList<Integer>(arNum);
-    arNumRemove.removeAll(arNum2);
-    for (Integer i : arNumRemove) {
+    arNumRetain.retainAll(arNum2);
+    for (Integer i : arNumRetain) {
       System.out.println(i);
     }
 
