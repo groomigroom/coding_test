@@ -10,7 +10,7 @@ class Main {
     arNum.add(5);
     arNum.add(2, 100);
     for (Integer i : arNum) {
-      
+      System.out.print(i + " ");
     }
   }
 }
