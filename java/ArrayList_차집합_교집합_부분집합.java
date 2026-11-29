@@ -19,6 +19,6 @@ class Main {
       System.out.println(i);
     }
 
-    
+    System.out.println("부분집합 =====");
   }
 }
