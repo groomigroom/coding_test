@@ -5,5 +5,7 @@ class Main {
     ArrayList<String> groomiFriends = new ArrayList<String>();
     groomiFriends.add("김구름");
     groomiFriends.add("김두부");
+    groomiFriends.add("김콩");
+    groomiFriends.add("김굴흠");
   }
 }
