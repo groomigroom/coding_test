@@ -20,10 +20,20 @@ class Main {
     }
 
     System.out.println("부분집합 =====");
-    if (arNum.containAll(arNum2)) {
+    if (arNum.containsAll(arNum2)) {
       System.out.println("부분집합");
     } else {
       System.out.println("부분집합 아님!!!!!!!!!!!!!!!!!!!!!!!!!");
     }
   }
 }
+/*
+차집합 =====
+1
+4
+교집합 =====
+2
+3
+부분집합 =====
+부분집합
+*/
