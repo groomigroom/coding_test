@@ -9,5 +9,8 @@ class Main {
     arNum.add(4);
     arNum.add(5);
     arNum.add(2, 100);
+    for (Integer i : arNum) {
+      
+    }
   }
 }
