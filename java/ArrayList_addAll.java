@@ -2,7 +2,7 @@ import java.util.*;
 
 class Main {
   public static void main(String[] args) {
-    List<Integer> list = Arrays.asList(11, 22, 33, 44, 55);
+    ArrayList<Integer> arNum = new ArrayList<Integer>(Arrays.asList(1, 2, 3));
     for (int i : list) {
       System.out.println(i);
     }
