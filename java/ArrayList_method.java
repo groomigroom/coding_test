@@ -16,5 +16,10 @@ class Main {
     for (String s : groomiFriends) {
       System.out.println(s);
     }
+    if (groomiFriends.indexOf("김구름") == 0) {
+      System.out.println("xx");
+    } else {
+      System.out.println("oo");
+    }
   }
 }
