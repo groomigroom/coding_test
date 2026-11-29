@@ -3,5 +3,11 @@ import java.util.*;
 class Main {
   public static void main(String[] args) {
     ArrayList<Integer> arNum = new ArrayList<Integer>(Arrays.asList(12, 34, 56));
+
+    Integer[] ar = new Integer[arNum.size()];
+    arNum.toArray(ar);
+    for (int a : ar) {
+      System.out.println(a);
+    }
   }
 }
