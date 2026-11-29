@@ -6,5 +6,6 @@ class Main {
     ArrayList<Integer> arNum2 = new ArrayList<Integer>(Arrays.asList(2, 3));
 
     System.out.println("차집합 =====");
+    ArrayList<Integer> arNumRemove = new ArrayList<Integer>(arNum);
   }
 }
