@@ -21,7 +21,9 @@ class Main {
 
     System.out.println("부분집합 =====");
     if (arNum.containAll(arNum2)) {
-      
+      System.out.println("부분집합");
+    } else {
+      System.out.println("부분집합 아님!!!!!!!!!!!!!!!!!!!!!!!!!");
     }
   }
 }
