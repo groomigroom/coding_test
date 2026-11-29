@@ -12,6 +12,9 @@ class Main {
     }
     System.out.println("새로운 친구 추가");
     groomiFriends.remove(2);
-    
+    groomiFriends.set(2, "김구름구름");
+    for (String s : groomiFriends) {
+      System.out.println(s);
+    }
   }
 }
