@@ -15,5 +15,13 @@ class Main {
     for (Integer i : sub) {
       System.out.println(i);
     }
+    
+    sub.set(1, 200);
+    System.out.println("arNum");
+    for (Integer i : arNum) {
+      System.out.println(i);
+    }
+
+    sub.clear();
   }
 }
