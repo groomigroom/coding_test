@@ -7,5 +7,9 @@ class Main {
 
     System.out.println("차집합 =====");
     ArrayList<Integer> arNumRemove = new ArrayList<Integer>(arNum);
+    arNumRemove.removeAll(arNum2);
+    for (Integer i : arNumRemove) {
+      System.out.println(i);
+    }
   }
 }
