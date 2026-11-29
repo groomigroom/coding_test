@@ -10,5 +10,6 @@ class Main {
     for (String s : groomiFriends) {
       System.out.println(s);
     }
+    System.out.println("새로운 친구 추가");
   }
 }
