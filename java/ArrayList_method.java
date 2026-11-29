@@ -3,5 +3,6 @@ import java.util.*;
 class Main {
   public static void main(String[] args) {
     ArrayList<String> groomiFriends = new ArrayList<String>();
+    groomiFriends.add("김구름");
   }
 }
