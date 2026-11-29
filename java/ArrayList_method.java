@@ -7,6 +7,8 @@ class Main {
     groomiFriends.add("김두부");
     groomiFriends.add("김콩");
     groomiFriends.add("김굴흠");
-    for (String s : )
+    for (String s : groomiFriends) {
+      System.out.println(s);
+    }
   }
 }
