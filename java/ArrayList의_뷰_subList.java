@@ -23,5 +23,8 @@ class Main {
     }
 
     sub.clear();
+    for (Integer i : arNum) {
+      System.out.println(i);
+    }
   }
 }
