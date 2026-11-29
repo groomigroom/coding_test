@@ -3,7 +3,7 @@ import java.util.*;
 class Main {
   public static void main(String[] args) {
     ArrayList<Integer> arNum = new ArrayList<Integer>(Arrays.asList(1, 2, 3));
-    ArrayList<Integer> arNum2 = new ArrayList<Integer>(Arrays.asList(4, 5, 6));
+    ArrayList<Integer> arNum2 = new ArrayList<Integer>(Arrays.asList(4, 5, 2));
     for (int i : list) {
       System.out.println(i);
     }
