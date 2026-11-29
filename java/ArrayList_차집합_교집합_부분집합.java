@@ -20,5 +20,8 @@ class Main {
     }
 
     System.out.println("부분집합 =====");
+    if (arNum.containAll(arNum2)) {
+      
+    }
   }
 }
