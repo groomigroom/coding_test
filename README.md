@@ -31,3 +31,55 @@ https://github.com/groomigroom/coding_test/blob/main/java/%EA%B3%84%EC%88%98%EC%
 * 책47쪽꺼 분석해서 만들기
 
 * 52쪽부터 일단 읽고 나서.
+
+```
+ //ArrayList_sublist
+
+import java.util.*;
+
+class Main {
+   public static void main(String[] args) {
+       ArrayList<Integer> arNum = new ArrayList<Integer>(Arrays.asList(1,2,3,4,5));
+        List<Integer> sub = arNum.subList(1,4);
+        arNum.remove(2);
+       for(Integer i : sub) {
+            System.out.print(i + " ");
+       }
+    }
+}
+
+//------------------------
+
+//LinkedList.java
+import java.util.*;
+
+class Main {
+   public static void main(String[] args) {
+        LinkedList<String> arName = new LinkedList<String>();
+       arName.add("김구름");
+       //2개더 추가하기 그리고 (1, "김구름이")이런식으로도 추가하기
+
+    //위에꺼 for 방식으로 print 하기
+   }
+}
+
+//---‐---:-:-;-;-;-;-;-;-;-,-;-;-;
+
+//위에꺼 파일에다가 iterator 추가하기
+반복자인데, 마지막 읽은 위치를 저장해 두는거가 iterator
+임포트 자바 유틸 별은 그대로
+Iterator<String> it = arName.iterator();
+while(it.hasNext()) {
+    System.out.println(it.next());
+}
+
+//---;-;'xbxbxnxnxnxnxnxnxn
+
+//이번에는 Iterator 역순으로 뽑는거
+이런거는 ListIterator가 가능
+ListIterator<String> it = arName.listIterator(arName.size());
+while(it.hasPrevious()) {
+    System.out.println(it.previous());
+}
+
+```
