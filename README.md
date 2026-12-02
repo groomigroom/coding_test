@@ -32,16 +32,4 @@ https://github.com/groomigroom/coding_test/blob/main/java/%EA%B3%84%EC%88%98%EC%
 
 * 52쪽부터 일단 읽고 나서.
 
-```
 
-
-//---;-;'xbxbxnxnxnxnxnxnxn
-
-//이번에는 Iterator 역순으로 뽑는거
-이런거는 ListIterator가 가능
-ListIterator<String> it = arName.listIterator(arName.size());
-while(it.hasPrevious()) {
-    System.out.println(it.previous());
-}
-
-```
