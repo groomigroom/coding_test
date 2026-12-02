@@ -50,18 +50,7 @@ class Main {
 
 //------------------------
 
-//LinkedList.java
-import java.util.*;
-
-class Main {
-   public static void main(String[] args) {
-        LinkedList<String> arName = new LinkedList<String>();
-       arName.add("김구름");
-       //2개더 추가하기 그리고 (1, "김구름이")이런식으로도 추가하기
-
-    //위에꺼 for 방식으로 print 하기
-   }
-}
+https://github.com/groomigroom/coding_test/blob/main/java/ArrayList_sublist.java
 
 //---‐---:-:-;-;-;-;-;-;-;-,-;-;-;
 
