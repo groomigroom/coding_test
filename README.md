@@ -33,20 +33,7 @@ https://github.com/groomigroom/coding_test/blob/main/java/%EA%B3%84%EC%88%98%EC%
 * 52쪽부터 일단 읽고 나서.
 
 ```
- //ArrayList_sublist
 
-
-https://github.com/groomigroom/coding_test/blob/main/java/ArrayList_sublist.java
-
-//---‐---:-:-;-;-;-;-;-;-;-,-;-;-;
-
-//위에꺼 파일에다가 iterator 추가하기
-반복자인데, 마지막 읽은 위치를 저장해 두는거가 iterator
-임포트 자바 유틸 별은 그대로
-Iterator<String> it = arName.iterator();
-while(it.hasNext()) {
-    System.out.println(it.next());
-}
 
 //---;-;'xbxbxnxnxnxnxnxnxn
 
