@@ -35,20 +35,6 @@ https://github.com/groomigroom/coding_test/blob/main/java/%EA%B3%84%EC%88%98%EC%
 ```
  //ArrayList_sublist
 
-import java.util.*;
-
-class Main {
-   public static void main(String[] args) {
-       ArrayList<Integer> arNum = new ArrayList<Integer>(Arrays.asList(1,2,3,4,5));
-        List<Integer> sub = arNum.subList(1,4);
-        arNum.remove(2);
-       for(Integer i : sub) {
-            System.out.print(i + " ");
-       }
-    }
-}
-
-//------------------------
 
 https://github.com/groomigroom/coding_test/blob/main/java/ArrayList_sublist.java
 
