@@ -30,7 +30,4 @@ https://github.com/groomigroom/coding_test/blob/main/java/%EA%B3%84%EC%88%98%EC%
 * https://github.com/groomigroom/coding_test/blob/main/java/%EC%9D%B4%EC%B0%A8%EC%9B%90_ArrayList.md
 * 책47쪽꺼 분석해서 만들기
 
-* 52쪽부터 일단 읽고 나서.
-
-* 54쪽꺼 일단 풀었는데 확인해보기 책보고
-https://github.com/groomigroom/coding_test/blob/main/java/%EC%88%AB%EC%9E%90%EC%9D%98_%ED%95%A9_%EA%B5%AC%ED%95%98%EA%B8%B0.java
+* 57쪽거 읽어보고
