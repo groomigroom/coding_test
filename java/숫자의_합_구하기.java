@@ -22,5 +22,8 @@ public class Main {
     String sNum = sc.next();
     char[] cNum = sNum.toCharArray();
     int sum = 0;
+    for (int i = 0; i < cNum.length; i++) {
+      
+    }
   }
 }
