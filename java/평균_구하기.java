@@ -15,8 +15,9 @@ for로 각 과목별 점수들 배열 돌려서
 
 ===>
 */
-for (int i = 0; i < subjectScores.length; i++)
-subjectScores[i] = subjectScores[i]/maxScore*100
+for (int i = 0; i < subjectScores.length; i++) {
+	subjectScores[i] = subjectScores[i]/maxScore*100;
+}
 
 for 각 과목별 점수합 구한 후
 /N으로 평균 구하기
