@@ -21,6 +21,8 @@ for (int i = 0; i < subjectScores.length; i++) {
 
 int lastSum = 0;
 
-for (int i = 0; i < subjectScores.length; i++)
+for (int i = 0; i < subjectScores.length; i++) {
+	lastSum += subjectScores[i];
+}
 
-/N으로 평균 구하기
+System.out.println((double)lastSum/N);
