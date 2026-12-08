@@ -4,9 +4,12 @@ int N = 3;
 int[] subjectScores = {30, 40, 50};
 
 int maxScore = 0;
-if (subjectScores[i] > maxScore) {
-	maxScore = subjectScores[i]
+for (int i = 0; i < subjectScores.length; i++) {
+	if (subjectScores[i] > maxScore) {
+		maxScore = subjectScores[i];
+	}
 }
+
 
 for로 각 과목별 점수들 배열 돌려서
 
