@@ -19,5 +19,8 @@ for (int i = 0; i < subjectScores.length; i++) {
 	subjectScores[i] = subjectScores[i]/maxScore*100;
 }
 
-for 각 과목별 점수합 구한 후
+int lastSum = 0;
+
+for (int i = 0; i < subjectScores.length; i++)
+
 /N으로 평균 구하기
