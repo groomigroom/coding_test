@@ -1,5 +1,7 @@
-N = 과목의 개수
-subjectScores = 각 과목별 점수들 배열
+//N = 과목의 개수
+int N = 3;
+//subjectScores = 각 과목별 점수들 배열
+int[] subjectScores = {30, 40, 50};
 
 maxScore = 0;
 if (subjectScores[i] > maxScore) {
