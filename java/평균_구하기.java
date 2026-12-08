@@ -1,28 +1,34 @@
-//N = 과목의 개수
-int N = 3;
-//subjectScores = 각 과목별 점수들 배열
-int[] subjectScores = {30, 40, 50};
+import java.util.*;
 
-int maxScore = 0;
-for (int i = 0; i < subjectScores.length; i++) {
-	if (subjectScores[i] > maxScore) {
-		maxScore = subjectScores[i];
-	}
+public class Main {
+    public static void main(String[] args) {
+      //N = 과목의 개수
+      int N = 3;
+      //subjectScores = 각 과목별 점수들 배열
+      int[] subjectScores = {40, 80, 60};
+
+      int maxScore = 0;
+      for (int i = 0; i < subjectScores.length; i++) {
+        if (subjectScores[i] > maxScore) {
+          maxScore = subjectScores[i];
+        }
+      }
+
+      /*
+      for로 각 과목별 점수들 배열 돌려서
+
+      ===>
+      */
+      for (int i = 0; i < subjectScores.length; i++) {
+        subjectScores[i] = subjectScores[i]/maxScore*100;
+      }
+
+      int lastSum = 0;
+
+      for (int i = 0; i < subjectScores.length; i++) {
+        lastSum += subjectScores[i];
+      }
+
+      System.out.println((double)lastSum/N);
+    }
 }
-
-/*
-for로 각 과목별 점수들 배열 돌려서
-
-===>
-*/
-for (int i = 0; i < subjectScores.length; i++) {
-	subjectScores[i] = subjectScores[i]/maxScore*100;
-}
-
-int lastSum = 0;
-
-for (int i = 0; i < subjectScores.length; i++) {
-	lastSum += subjectScores[i];
-}
-
-System.out.println((double)lastSum/N);
