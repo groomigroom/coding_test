@@ -30,6 +30,4 @@ https://github.com/groomigroom/coding_test/blob/main/java/%EA%B3%84%EC%88%98%EC%
 * https://github.com/groomigroom/coding_test/blob/main/java/%EC%9D%B4%EC%B0%A8%EC%9B%90_ArrayList.md
 * 책47쪽꺼 분석해서 만들기
 
-* 57쪽거 읽어보고
-* https://github.com/groomigroom/coding_test/blob/main/java/%ED%8F%89%EA%B7%A0_%EA%B5%AC%ED%95%98%EA%B8%B0.java
-* 57쪽거인데 왜 오답인지 파악하기
+* 57쪽거 이제는 답지 봐보기
