@@ -19,14 +19,17 @@ public class Main {
 
       ===>
       */
+
+      double[] lastScores = new double[subjectScores.length];
+      
       for (int i = 0; i < subjectScores.length; i++) {
-        subjectScores[i] = subjectScores[i]/maxScore*100;
+        lastScores[i] = (double)subjectScores[i]/maxScore*100;
       }
 
-      int lastSum = 0;
+      double lastSum = 0;
 
       for (int i = 0; i < subjectScores.length; i++) {
-        lastSum += subjectScores[i];
+        lastSum += lastScores[i];
       }
 
       System.out.println((double)lastSum/N);
