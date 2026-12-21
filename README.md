@@ -31,3 +31,6 @@ https://github.com/groomigroom/coding_test/blob/main/java/%EA%B3%84%EC%88%98%EC%
 * 책47쪽꺼 분석해서 만들기
 
 * 60쪽까지꺼 정리하기
+* https://github.com/groomigroom/coding_test/blob/main/java/%ED%8F%89%EA%B7%A0_%EA%B5%AC%ED%95%98%EA%B8%B0_%EB%8B%B5.java
+
+* 돌려보기
